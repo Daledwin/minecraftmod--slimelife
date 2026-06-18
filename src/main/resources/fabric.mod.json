@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "slimelife",
+	"version": "${version}",
+	"name": "Slime Life",
+	"description": "Un mod Fabric.",
+	"authors": [],
+	"contact": {},
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"hugo.brua.slimelife.Slimelife"
+		],
+		"client": [
+			"hugo.brua.slimelife.client.SlimelifeClient"
+		]
+	},
+	"mixins": [
+		"slimelife.mixins.json",
+		{
+			"config": "slimelife.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
